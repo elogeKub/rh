@@ -1,0 +1,32 @@
+.home_container {
+    /* top: 20px; */
+    position: relative;
+
+}
+
+.img_background {
+    object-fit: cover;
+    height: 450px;
+    width: 100vw;
+
+}
+
+@media screen and (max-width: 1024px) {
+    .img_background {
+        object-fit: cover;
+        height: 300px;
+        width: 100vw;
+
+    }
+}
+
+/* p {
+    position: absolute;
+    top: 200px;
+    left: 50%;
+    color: white;
+    translate: -50% -50%;
+    font-size: 100px;
+    font-weight: bold;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+} */

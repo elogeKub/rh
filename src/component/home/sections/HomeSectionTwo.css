@@ -1,0 +1,121 @@
+.container_two {
+    height: 700px;
+    background-position: right left;
+    background-color: rgb(163, 208, 247);
+    /* background-image: linear-gradient(rgb(177, 220, 238), rgb(163, 208, 247)); */
+}
+
+.section_two {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-right: auto;
+    margin-left: auto;
+    width: 80%;
+}
+
+.container_card {
+    height: 640px;
+    width: 550px;
+    border-radius: 10px;
+    background-color: #09163d;
+    margin-top: 30px;
+
+}
+
+.container_img_card p {
+    color: white;
+    text-align: center;
+    font-size: 25px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+
+.container_img_card .church_name {
+    color: white;
+    text-align: center;
+    font-size: 17px;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+
+.container_img_card img {
+    object-fit: contain;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 350px;
+    height: 350px;
+    margin-top: 20px;
+    border-radius: 150px;
+}
+
+
+.container_schedule {
+    height: 640px;
+    width: 550px;
+    border-radius: 10px;
+    background-color: rgb(67, 70, 76);
+    margin-top: 30px;
+    color: white;
+}
+
+
+.container_schedule_houry {
+
+    text-align: center;
+    font-size: 25px;
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.service_service_service {
+    display: flex;
+    font-size: 20px;
+    margin: 20px 20px 40px 20px;
+    justify-content: space-evenly;
+}
+
+
+.draw_line {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: 1px solid cadetblue;
+    width: 200px;
+}
+
+.prayer_online {
+    display: flex;
+    font-size: 20px;
+    margin: 20px 20px 0px 20px;
+    justify-content: space-evenly;
+}
+
+.draw_line_end {
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border: 1px solid cadetblue;
+    width: 100%;
+}
+
+.get_in_touch {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 25px;
+}
+
+@media screen and (max-width: 1024px) {
+
+    .container_two {
+        font-size: 20px;
+
+    }
+
+}
+
+
+@media screen and (max-width: 720px) {}
+
+@media screen and (max-width: 620px) {}
